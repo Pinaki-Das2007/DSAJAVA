@@ -8,6 +8,8 @@ public class pattern2 {
                 System.out.print("* " );
                }
                System.out.println( );
+
+            //    this commnet is due to check the status of the git in my file 
         }
     }
 }
