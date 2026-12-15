@@ -1,5 +1,5 @@
 import java.util.ArrayList;
-import java.util.Collection;
+import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 
@@ -81,6 +81,21 @@ public class j1{
         System.out.println("Does list3 contain 100? "+ list3.contains(100));
 
 
+        list.add(12);
+        list.add(6);
+        System.out.println("Printing entire list: "+list);
+
+
+        // sort an arraylist
+        Collections.sort(list);
+        System.out.println("Printing the sorted list: "+list);
+        Collections.reverse(list);
+        System.out.println("Printing the reversed list: "+list);
+
+
+        // clone()
+        ArrayList<Integer> newlist = (ArrayList<Integer>) list.clone();
+        System.out.println("Printing the cloned list: "+newlist);
 
 
         
