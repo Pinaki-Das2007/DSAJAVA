@@ -97,6 +97,16 @@ public class j1{
         ArrayList<Integer> newlist = (ArrayList<Integer>) list.clone();
         System.out.println("Printing the cloned list: "+newlist);
 
+        // ensureCapacity()
+        ArrayList<Integer> marks = new ArrayList<>();
+        marks.ensureCapacity(100);
+
+        // isEmpty()
+        System.out.println(newlist.isEmpty());
+        System.out.println(marks.isEmpty());
+
+        // indexOf()
+        System.out.println(newlist.indexOf(40));
 
         
 
