@@ -61,7 +61,25 @@ public class j1{
         list3.add(11);
         list3.add(12);
         list3.add(14);
-        System.out.println(list3.get(1));
+        // get(index)
+        System.out.println("By using get() = "+list3.get(1));
+
+
+        // set(index, value)
+        System.out.println("Before setting index 1 to 100:" + list3);
+        list3.set(1,100);
+        System.out.println("After setting index 1 to 100: " + list3);
+
+        // toArray()
+        Object[] arr = list3.toArray();
+        for(Object o: arr){
+            System.out.println("Array element: "+o);
+        }
+
+
+        // contains()
+        System.out.println("Does list3 contain 100? "+ list3.contains(100));
+
 
 
 
