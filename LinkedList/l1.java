@@ -45,6 +45,33 @@ public class l1{
 
         System.out.println("Size of the list 2 after after clearing "+  list2.size());
 
+        // addFirst and addLast
+        list.add(12);
+        list.add(6);
+
+        list.remove(3);
+        
+
+        System.out.println("Printing Entire list "+ list);
+        list.addFirst(101);
+        list.addLast(102);
+        System.out.println(list);
+
+        // list.removeFirst();
+        // list.removeLast();
+        // System.out.println(list);
+
+        // getFirst and getlast
+        System.out.println(list.getFirst());
+        System.out.println(list.getLast());
+        
+
+
+        
+
+
+
+
 
         
 
