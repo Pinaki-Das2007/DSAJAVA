@@ -64,6 +64,13 @@ public class l1{
         // getFirst and getlast
         System.out.println(list.getFirst());
         System.out.println(list.getLast());
+
+        // peek()
+
+        System.out.println("peek" + list.peek());
+
+        // poll()
+        System.out.println("poll" + list.poll());
         
 
 
