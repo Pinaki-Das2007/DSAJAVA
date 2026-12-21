@@ -7,7 +7,9 @@ public class v1{
         Vector <Integer> v = new Vector<Integer>();
         Vector <String> v2 = new Vector<String>();
 
-        
+        v.add(12);
+        v.add(3);
+
 
 
 
